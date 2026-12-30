@@ -1,4 +1,4 @@
-# 01 - Getting Started with ESP32
+# 01 Getting Started with ESP32
 
 ## Overview
 
