@@ -1,5 +1,4 @@
 # 01 Getting Started with ESP32
-
 ## Overview
 
 This is the first stage of my ESP32 learning journey.
